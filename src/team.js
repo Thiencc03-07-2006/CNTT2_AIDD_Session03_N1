@@ -1,2 +1,2 @@
-const team = ['An', 'Bình', 'Hà', 'Nam'];
+const team = ['An', 'Ánh', 'Bình', 'Hà', 'Nam'];
 module.exports = { team };
